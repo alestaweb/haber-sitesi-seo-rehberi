@@ -303,6 +303,8 @@ Haber sitelerinin en değerli ama en ihmal edilen varlığı arşividir.
 - Video varsa ayrı bir video şeması ve video site haritası düşünülmelidir; küçük resim,
   süre ve yükleme tarihi alanları doldurulur.
 
+Discover akışında görünmek için görsel ve başlık önerileri: [Google Discover'da görünmek: 12 hata](docs/google-discover-12-hata.md).
+
 ---
 
 ## 13. Yapay zekâ arama motorları ve alıntılanabilirlik
@@ -393,6 +395,7 @@ Yalnızca resmî ve kamuya açık belgeler:
 
 ## Makaleler
 
+- [Google Discover'da görünmek: haber siteleri için 12 hata](docs/google-discover-12-hata.md)
 - [Haber başlığı ve özet: arama motoru ile okur arasında denge](docs/haber-basligi-ve-ozet.md)
 - [Haber sitesinde yazar sayfası ve yazar kimliği nasıl kurulur?](docs/yazar-sayfasi-ve-yazar-kimligi.md)
 
@@ -411,4 +414,4 @@ Düzeltme ve ekleme önerileri için issue açabilirsiniz. Kabul edilmeyenler:
 MIT. Derleyen: [Alesta WEB](https://alestaweb.com) — 2005'ten beri haber ve e-ticaret
 yazılımı geliştiriyor.
 
-Son güncelleme: 2026-10-19
+Son güncelleme: 2026-12-04
