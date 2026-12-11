@@ -395,6 +395,7 @@ Yalnızca resmî ve kamuya açık belgeler:
 
 ## Makaleler
 
+- [Haber site haritası: kurulum ve 12 sık hata](docs/haber-site-haritasi-12-hata.md)
 - [Google Discover'da görünmek: haber siteleri için 12 hata](docs/google-discover-12-hata.md)
 - [Haber başlığı ve özet: arama motoru ile okur arasında denge](docs/haber-basligi-ve-ozet.md)
 - [Haber sitesinde yazar sayfası ve yazar kimliği nasıl kurulur?](docs/yazar-sayfasi-ve-yazar-kimligi.md)
@@ -414,4 +415,4 @@ Düzeltme ve ekleme önerileri için issue açabilirsiniz. Kabul edilmeyenler:
 MIT. Derleyen: [Alesta WEB](https://alestaweb.com) — 2005'ten beri haber ve e-ticaret
 yazılımı geliştiriyor.
 
-Son güncelleme: 2026-12-04
+Son güncelleme: 2026-12-11
