@@ -288,6 +288,8 @@ Haber sitelerinin en değerli ama en ihmal edilen varlığı arşividir.
 - **Etiket ve kategori sayfaları** kontrolsüz çoğalırsa birbirinin kopyası yüzlerce zayıf
   sayfa oluşur. Az sayıda, gerçekten kullanılan etiket daha iyidir.
 
+Ayrıntılı yazı: [Haber arşivi: güncelleme, birleştirme ve kaldırmada 12 sık hata](docs/haber-arsivi-12-hata.md)
+
 ---
 
 ## 12. Görsel ve video SEO'su
@@ -395,6 +397,7 @@ Yalnızca resmî ve kamuya açık belgeler:
 
 ## Makaleler
 
+- [Haber arşivi: güncelleme, birleştirme ve kaldırmada 12 sık hata](docs/haber-arsivi-12-hata.md)
 - [Haber site haritası: kurulum ve 12 sık hata](docs/haber-site-haritasi-12-hata.md)
 - [Google Discover'da görünmek: haber siteleri için 12 hata](docs/google-discover-12-hata.md)
 - [Haber başlığı ve özet: arama motoru ile okur arasında denge](docs/haber-basligi-ve-ozet.md)
@@ -415,4 +418,4 @@ Düzeltme ve ekleme önerileri için issue açabilirsiniz. Kabul edilmeyenler:
 MIT. Derleyen: [Alesta WEB](https://alestaweb.com) — 2005'ten beri haber ve e-ticaret
 yazılımı geliştiriyor.
 
-Son güncelleme: 2026-12-11
+Son güncelleme: 2026-12-28
